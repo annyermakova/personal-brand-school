@@ -1,0 +1,197 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ДНК бренда · Любимый бренд — это зеркало</title><style>:root{--milk:#F8F1E4;--sand:#EDE0CE;--red:#C7301F;--green:#4C6B49;--ink:#1B1A17}
+section{padding:128px;box-sizing:border-box;font-family:'Manrope',Arial,sans-serif;color:var(--ink);background:var(--milk);display:flex;flex-direction:column}
+section.sand{background:var(--sand)}
+section.grid{background:var(--green);color:var(--milk)}
+section.gridred{background:var(--red);color:var(--milk)}
+.grid>:not(img):not(.source),.gridred>:not(img):not(.source){position:relative}
+img.bg{position:absolute;top:0;height:1080px;object-fit:cover;border-radius:0}
+.eyebrow{font-family:'Oswald',Arial,sans-serif;font-size:24px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 24px}
+.grid .eyebrow,.gridred .eyebrow{color:var(--milk)}
+h1,h2{font-family:'Montserrat',Arial,sans-serif;font-weight:800;margin:0;letter-spacing:-.01em}
+h1{font-size:120px;line-height:1.02}
+h2{font-size:72px;line-height:1.08;margin:0 0 40px}
+.acc{font-family:'Lora',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+h3{font-family:'Oswald',Arial,sans-serif;font-size:28px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px;color:var(--ink)}
+p{font-size:32px;line-height:1.4;margin:0;color:var(--ink)}
+.grid p,.gridred p,.grid h1,.grid h2,.gridred h1,.gridred h2,.gridred h3{color:var(--milk)}
+p.lead{font-size:44px;line-height:1.3;font-weight:500}
+p.small{font-size:24px;line-height:1.4}
+p.source{position:absolute;left:128px;bottom:64px;width:1664px;font-family:'Oswald',Arial,sans-serif;font-size:24px;letter-spacing:.08em;margin:0}
+.foot{padding:128px 128px 160px}
+.row{display:flex;gap:48px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--sand);border-radius:18px;padding:36px 40px;box-sizing:border-box}
+.sand .card{background:var(--milk)}
+.card p{font-size:28px;line-height:1.4}
+.card .num{font-family:'Oswald',Arial,sans-serif;font-size:40px;font-weight:600;color:var(--ink);margin:0 0 8px;line-height:1}
+table{border-collapse:collapse;width:100%}
+th{font-family:'Oswald',Arial,sans-serif;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);text-align:left;padding:0 24px 20px 0;border-bottom:2px solid var(--ink);font-weight:500}
+td{font-size:28px;line-height:1.35;color:var(--ink);padding:24px 24px 24px 0;border-bottom:1px solid #CDBFAA;vertical-align:top}
+td.brand{font-family:'Montserrat',Arial,sans-serif;font-size:32px;font-weight:800;width:300px}
+img.photo{object-fit:cover;border-radius:18px;display:block}
+.fade{animation:fadeUp .7s ease both}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}}
+td.brand.dna{width:520px;font-size:30px}
+td{font-size:30px}
+.card p.lead{font-size:44px;line-height:1.25;font-weight:600}
+@font-face{font-family:Manrope;src:url(fonts/Manrope.ttf)}@font-face{font-family:Montserrat;src:url(fonts/Montserrat.ttf);font-weight:100 900}@font-face{font-family:Oswald;src:url(fonts/Oswald.ttf);font-weight:100 900}@font-face{font-family:Lora;src:url(fonts/Lora-Italic.ttf);font-style:italic}*{box-sizing:border-box}body{margin:0;background:#f8f1e4;color:#1b1a17;font-family:Manrope,sans-serif}#stage{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden}.slide{position:absolute;inset:0}.slide[hidden]{display:none}.slide>section{position:absolute!important;top:0;left:0;width:1920px;height:1080px;overflow:hidden;transform:scale(var(--scale));transform-origin:left top}nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px}nav button{font:500 14px Oswald,sans-serif;color:inherit;border:1px solid #1b1a17;background:transparent;cursor:pointer;padding:8px 12px;min-height:40px}nav button:disabled{opacity:.3;cursor:default}nav button:focus-visible{outline:3px solid #c7301f;outline-offset:2px}#count{font:500 14px Oswald,sans-serif;white-space:nowrap}body:fullscreen{display:flex;flex-direction:column;justify-content:center;background:#1b1a17}body:fullscreen nav{background:#f8f1e4}body:fullscreen #stage{max-height:calc(100dvh - 64px);width:min(100vw,calc((100dvh - 64px)*16/9));margin:auto}@media(max-width:380px){nav{gap:5px;padding:8px}nav button{padding:8px;font-size:13px}}#full{white-space:nowrap}.fade{animation:none!important;opacity:1!important}</style><body><main id="stage" aria-label="Презентация «ДНК бренда»"><div class="slide" aria-label="Слайд 1 из 12"><section id="cover" class="grid" data-transition="fade">
+<img class="bg" src="brand-dna/grid-green-full.jpg" alt="" data-alt="decorative" style="left:0;width:1920px">
+<p class="eyebrow">Бренд-стратегия · урок</p>
+<div style="margin-top:auto">
+<h1>ДНК <span class="acc">бренда</span></h1>
+<p class="lead" style="margin-top:40px;width:1560px">Любимые бренды — это зеркало. Нас цепляет в чужом бренде то, что мы ценим в себе. Не продукт — характер.</p>
+</div>
+<p class="source" style="color:var(--milk);text-align:right">BRAND TO GO · Анна Ермакова</p>
+
+</section>
+</div><div class="slide" aria-label="Слайд 2 из 12" hidden><section id="avg-mine">
+<div class="row" style="flex:1;gap:64px;align-items:stretch">
+<img class="photo" src="brand-dna/camp1.jpg" alt="Кампания AVGVST: девушка держит во рту серебряную подвеску" style="width:620px;height:824px">
+<div style="flex:1;display:flex;flex-direction:column">
+<p class="eyebrow">Мой пример</p>
+<h2>Почему мне нравится <span class="acc">AVGVST</span></h2>
+<ul style="margin:0 0 40px;padding-left:36px;font-size:32px;line-height:1.4">
+<li>Магазин плюс specialty-кофе: лайфстайл, а не бутик</li>
+<li>Дерзость в коммуникации: неформальность, бунтарство</li>
+<li>Серебро и горный хрусталь вместо бриллиантов, акцент на дизайне и формах</li>
+<li>Украшения для тех, кто не носит украшения</li>
+</ul>
+<div class="card" style="margin-top:auto"><h3>О чём это говорит</h3><p class="lead">Мне нравится смелость. Современное искусство и без лишних понтов.</p></div>
+</div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 3 из 12" hidden><section id="avg-space" class="sand">
+<p class="eyebrow">Мой пример · AVGVST</p>
+<h2>Магазин, где хочется <span class="acc">остаться</span></h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;flex:1">
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/avg3.jpg" alt="Магазин AVGVST в Москве: жёлтая плитка, световые линии на потолке, длинная витрина" style="width:100%;height:700px"><h3 style="margin-top:20px">Москва · магазин</h3></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/spb-store.jpg" alt="Флагман AVGVST в Петербурге: изогнутая жёлтая стена и бетон" style="width:100%;height:700px"><h3 style="margin-top:20px">Петербург · флагман</h3></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/spb-coffee.jpg" alt="Кофейня во флагмане AVGVST в Петербурге: жёлтые барные стулья у серого стола" style="width:100%;height:700px"><h3 style="margin-top:20px">Петербург · specialty-кофейня</h3></div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 4 из 12" hidden><section id="avg-peace">
+<div class="row" style="flex:1;gap:64px;align-items:center">
+<div style="width:900px">
+<p class="eyebrow">Мой пример · AVGVST</p>
+<h2>Peace and <span class="acc">Love</span></h2>
+<div class="card" style="margin-bottom:24px"><h3>2020</h3><p style="font-size:30px">Коллекция Peace and Love в поддержку женщин, пострадавших от домашнего насилия (часть стоимости украшений направлялась на юридическую помощь пострадавшим)</p></div>
+<div class="card"><h3>2022</h3><p style="font-size:30px">Линейка обрела дополнительное антивоенное звучание. Её не только не сняли с производства, но и усилили новыми продуктами и рекламой</p></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img class="photo" src="brand-dna/peace-black.jpg" alt="Кольцо-печатка Peace and Love с чёрной эмалью: сердце и пацифик в одном знаке" style="width:100%;height:400px">
+<img class="photo" src="brand-dna/peace-ad.jpg" alt="Реклама AVGVST: парень трёт глаз рукой с кольцом Peace and Love" style="width:100%;height:400px;object-position:center 40%">
+</div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 5 из 12" hidden><section id="avg-comm" class="sand">
+<div class="row" style="flex:1;gap:56px;align-items:stretch">
+<img class="photo" src="brand-dna/mail.jpg" alt="Приветственное письмо AVGVST: жёлтая шапка «Привет! С вами Август», фото девушки и текст о бренде" style="width:342px;height:824px;object-fit:cover;object-position:top">
+<div style="flex:1;display:flex;flex-direction:column">
+<p class="eyebrow">Мой пример · коммуникация</p>
+<h2>Пишут как друзья, а не как <span class="acc">бутик</span></h2>
+<div class="card" style="margin-bottom:24px"><h3>Рассылка</h3><p>Приветствие на «ты»: «Привет! С вами Август». Бренд рассказывает о себе как о целом мире: украшения, тату, пирсинг, книги, specialty-кофейня. В письмах не только скидки, но и плейлисты, архивы, истории коллекций</p></div>
+<div class="card"><h3>Тон</h3><p>Неформально, с иронией и позицией. Украшения — «маленькие скульптуры», а не инвестиция в бриллианты</p></div>
+</div>
+<img class="photo" src="brand-dna/camp9.jpg" alt="Кампания AVGVST: парень в твидовом пиджаке и водолазке с крупными серьгами и кольцом" style="width:400px;height:824px">
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 6 из 12" hidden><section id="avg-dna-table">
+<p class="eyebrow">Мой пример · ДНК AVGVST</p>
+<h2>Из чего собран <span class="acc">AVGVST</span></h2>
+<table>
+<tr><th>Элемент ДНК</th><th>Содержание</th></tr>
+<tr><td class="brand dna">Позиционирование</td><td>Украшения для тех, кто не носит украшения</td></tr>
+<tr><td class="brand dna">Миссия</td><td>Переосмыслить роль украшений в жизни человека</td></tr>
+<tr><td class="brand dna">Ценности</td><td>Индивидуальность, свобода, простота, любопытство, творчество</td></tr>
+<tr><td class="brand dna">Архетипы</td><td>Творец + Бунтарь + Мудрец</td></tr>
+<tr><td class="brand dna">Характер</td><td>Интеллектуальный, независимый, неконформный</td></tr>
+<tr><td class="brand dna">Визуальные коды</td><td>Жёлтый цвет, лаконичная геометрия, серебро, золото, хрусталь, эмаль</td></tr>
+</table>
+
+</section>
+</div><div class="slide" aria-label="Слайд 7 из 12" hidden><section id="homework" class="gridred">
+<img class="bg" src="brand-dna/grid-red-full.jpg" alt="" data-alt="decorative" style="left:0;width:1920px">
+<p class="eyebrow">Домашнее задание</p>
+<h2>Выберите 3 бренда с любого рынка, которые вам <span class="acc">нравятся</span></h2>
+<p class="lead" style="width:1500px;margin-bottom:56px">И разберите, что в них привлекает. Не в продукте: в ценностях и смыслах.</p>
+<div class="grid3" style="grid-template-columns:repeat(4,1fr)">
+<div><h3>Ценности</h3><p>За что бренд стоит, во что верит, против чего. Какой смысл несёт</p></div>
+<div><h3>Смотрите на</h3><p>Цвет, шрифт, фото, упаковку, пространство</p></div>
+<div><h3>Слушайте</h3><p>Как бренд говорит: тон, юмор, слова, которые повторяет</p></div>
+<div><h3>Чувствуйте</h3><p>Каким вы себя ощущаете рядом с ним. Что о вас говорит то, что он вам нравится</p></div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 8 из 12" hidden><section id="person-intro" style="justify-content:center">
+<p class="eyebrow">Упражнение</p>
+<h1 style="width:1600px">Бренд как <span class="acc">человек</span></h1>
+<p class="lead" style="margin-top:48px;width:1500px">А теперь представьте эти бренды живыми людьми. Какими бы они были?</p>
+<p style="margin-top:32px;width:1500px">Речь не о целевой аудитории, а о самом бренде: если бы любой бренд был человеком — какой он?</p>
+
+</section>
+</div><div class="slide" aria-label="Слайд 9 из 12" hidden><section id="person-examples" class="sand">
+<p class="eyebrow">Бренд как человек · примеры</p>
+<h2>Известные бренды, если бы они были <span class="acc">людьми</span></h2>
+<div class="grid3" style="gap:24px">
+<div class="card"><img src="brand-dna/logo-apple.png" alt="Логотип Apple" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px">
+<h3>Apple</h3><p>Дизайнер в чёрной водолазке. Говорит мало и просто, не терпит лишнего</p></div>
+<div class="card"><img src="brand-dna/logo-nike.png" alt="Логотип Nike" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px">
+<h3>Nike</h3><p>Тренер, который верит в тебя сильнее, чем ты сам. «Просто сделай»</p></div>
+<div class="card"><img src="brand-dna/logo-chanel.png" alt="Логотип Chanel" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px"><p>Парижанка за пятьдесят. Белая рубашка, жемчуг, своё мнение обо всём</p></div>
+<div class="card"><img src="brand-dna/logo-ikea.png" alt="Логотип IKEA" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px"><p>Практичный друг-швед. Поможет с переездом и накормит фрикадельками</p></div>
+<div class="card"><img src="brand-dna/logo-redbull.png" alt="Логотип Red Bull" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px"><p>Экстремал, который прыгает с парашютом раньше, чем дочитал инструкцию</p></div>
+<div class="card" style="outline:2px solid var(--ink);outline-offset:-2px"><img src="brand-dna/logo-avgvst.png" alt="Логотип AVGVST" style="height:48px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin:0 0 16px"><p>Девушка из Екатеринбурга. Читает Пастернака, пьёт чёрный кофе, носит серебряный леденец</p></div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 10 из 12" hidden><section id="cars" class="foot">
+<p class="eyebrow">Бренд как человек · пример</p>
+<h2 style="margin-bottom:32px">Авто-бренды как <span class="acc">животные</span></h2>
+<div style="display:grid;grid-template-columns:repeat(5,290px);gap:24px;justify-content:space-between">
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/audi.jpg" alt="Audi: олень в красном спортивном костюме на фоне небоскрёбов" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/mercedes.jpg" alt="Mercedes: тёмная птица в строгом костюме" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/bmw.jpg" alt="BMW: орёл в чёрном пиджаке среди небоскрёбов" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/tesla.jpg" alt="Tesla: гепард в красном костюме в ночном городе" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/volvo.jpg" alt="Volvo: белый медведь в пуховике на пирсе у фьорда" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/peugeot.jpg" alt="Peugeot: павлин в синем костюме с бокалом вина" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/fiat.jpg" alt="Fiat: борзая в очках и поло на итальянской улице" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/vw.jpg" alt="Volkswagen: пёс в кепке и худи" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/toyota.jpg" alt="Toyota: черепаха в стёганой куртке на скамейке" style="width:290px;height:290px;border-radius:18px"></div>
+<div style="display:flex;flex-direction:column"><img class="photo" src="brand-dna/skoda.jpg" alt="Škoda: медведь в рубашке на улице старого города" style="width:290px;height:290px;border-radius:18px"></div>
+</div>
+<p class="source">Иллюстрации: @gowago.ch</p>
+
+</section>
+</div><div class="slide" aria-label="Слайд 11 из 12" hidden><section id="person-questions" class="sand">
+<p class="eyebrow">Бренд как человек · задание</p>
+<h2>Опишите любимый бренд, как <span class="acc">друга</span></h2>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px">
+<div class="card"><h3>Возраст и пол</h3><p>Сколько ему лет?</p></div>
+<div class="card"><h3>Внешность</h3><p>Как он одет?</p></div>
+<div class="card"><h3>Голос</h3><p>Как говорит? Шутит?</p></div>
+<div class="card"><h3>Дом</h3><p>Где живёт, на чём ездит?</p></div>
+<div class="card"><h3>Свободное время</h3><p>Что читает, слушает, как проводит свободное время, куда ездит в отпуск?</p></div>
+<div class="card"><h3>Круг</h3><p>С кем дружит?</p></div>
+<div class="card"><h3>Ценности</h3><p>За что будет спорить?</p></div>
+<div class="card"><h3>Табу</h3><p>Чего не сделает никогда?</p></div>
+</div>
+
+</section>
+</div><div class="slide" aria-label="Слайд 12 из 12" hidden><section id="dna-what">
+<div class="row" style="flex:1;align-items:center;gap:80px">
+<img class="photo" src="brand-dna/iceberg.jpg" alt="Айсберг бренда: над водой имя и логотип, под водой стратегия, ценности, ДНК, личность, культура, тон голоса, миссия, эмоции, целевая аудитория" style="width:582px;height:824px;object-fit:contain;border-radius:18px">
+<div style="flex:1">
+<p class="eyebrow">Что такое ДНК бренда</p>
+<h2>Логотип и имя — это верхушка <span class="acc">айсберга</span></h2>
+<p class="lead">За брендом — то, что делает продукт или человека брендом: миссия, ценности, личность, тон голоса, культура, эмоции.</p>
+<p class="lead" style="margin-top:32px">Это и есть ДНК: код, по которому бренд узнают даже без визуала.</p>
+</div>
+</div>
+
+</section>
+</div></main><nav aria-label="Навигация по слайдам"><button id="prev" aria-label="Предыдущий слайд">Назад</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Следующий слайд">Дальше</button><button id="full">На весь экран</button></nav><script>const slides=[...document.querySelectorAll('.slide')],count=document.querySelector('#count'),prev=document.querySelector('#prev'),next=document.querySelector('#next');let current=0;function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.hidden=i!==current);count.textContent=(current+1)+' / '+slides.length;prev.disabled=current===0;next.disabled=current===slides.length-1}prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);document.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key))e.preventDefault();if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1);if(e.key==='Home')show(0);if(e.key==='End')show(slides.length-1)});let touchX;const stage=document.querySelector('#stage');stage.addEventListener('touchstart',e=>touchX=e.changedTouches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-touchX;if(Math.abs(d)>45)show(current+(d<0?1:-1))},{passive:true});new ResizeObserver(()=>stage.style.setProperty('--scale',stage.clientWidth/1920)).observe(stage);document.querySelector('#full').onclick=async()=>{if(document.fullscreenElement)await document.exitFullscreen();else if(document.body.requestFullscreen)await document.body.requestFullscreen();else window.open(location.href,'_blank','noopener')};document.addEventListener('fullscreenchange',()=>document.querySelector('#full').textContent=document.fullscreenElement?'Свернуть':'На весь экран');show(0);</script></body></html>
